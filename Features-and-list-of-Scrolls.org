@@ -1,0 +1,19 @@
+* Scrolls
+** Description: 
+The Scrolls are lores added to your tools and track statistics about these items. Each scroll can be applied to specific items only an track a certain stat about this item. 
+
+** Adding scrolls to items:
+1. Run /sscroll while holding a tool in your hand.
+2. Click on the scroll you want to add.
+3. Keep track of the stat in your item's lore ! 
+
+** List of scrolls
+| Scroll | Applicable Items | Desciption |
+| Blocks Broken | Pickaxe, Shovel, Axe | Count the number of blocks broken |
+| Ores Mined | Pickaxe | Count the number of ores mined |
+| Damage Dealt | Sword, Bow, Axe | Count the amount of damage dealt to mobs |
+| Mobs Killed | Sword, Bow | Count the amount of mobs killed |
+| Arrows Shot | Bow | Count the amount of arrows shot with the bow |
+| Logs Broken | Axe | Count the amount of log blocks broken |
+
+
