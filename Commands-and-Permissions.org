@@ -16,3 +16,4 @@
 | Mobs Killed | superscrolls.apply.mobskilled | 
 | Arrows Shot | superscrolls.apply.arrowsshot |
 | Logs Broken | superscrolls.apply.logsbroken |
+| Players Killed | superscrolls.apply.playerskilled |
