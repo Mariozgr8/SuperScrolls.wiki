@@ -15,5 +15,6 @@ The Scrolls are lores added to your tools and track statistics about these items
 | Mobs Killed | Sword, Bow | Count the amount of mobs killed |
 | Arrows Shot | Bow | Count the amount of arrows shot with the bow |
 | Logs Broken | Axe | Count the amount of log blocks broken |
+| Players Killed| Bow, Sword | Count the amout of players killed |
 
 
